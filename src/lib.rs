@@ -55,6 +55,10 @@ mod tests {
             //assert_eq!(fval.tag, 7);
             let bval = JS_NewBool(ctx, true);
             assert_eq!(bval.tag, 1);
+
+            JS_FreeValue(ctx, value);
+            JS_FreeContext(ctx);
+            JS_FreeRuntime(rt);
         }
     }
 }
